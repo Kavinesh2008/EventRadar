@@ -1,0 +1,49 @@
+1.  Number of users 
+
+        users
+        Admin
+
+2.  Deciding the routes for each users
+
+        /Events                  ----> Display all available events
+        /Events/:id              ----> View a specific event
+        /Events/search           ----> Search events
+        /MyRegistrations         ----> View my registered events
+        /RegisterEvent/:eventId  ----> Register for an event
+        /CancelRegistration/:id  ----> Cancel an event registration
+        /Profile                 ----> View my profile
+        /Admin/Events            ----> View all events
+        /Admin/AddEvent          ----> Add a new event
+        /Admin/Events/:id        ----> Edit a specific event
+        /Admin/DeleteEvent/:id   ----> Delete an event
+        /Admin/Users             ----> View all registered users
+        /Admin/Registrations     ----> View all event registrations
+
+3.  Deciding the methods for each routes 
+        
+        /Register ----> POST -----> Store user data in DB
+        /Login -----> POST -----> Validate user credentials
+        /Events -----> GET ------> Display all available events
+        /Events/:id ------> GET -----> Display specific event details
+        /Events/search ----> GET ------> Search and filter events
+        /RegisterEvent/:eventId -----> POST -----> Register for an event
+        /MyRegistrations ------> GET -----> Display user's registrations
+        /CancelRegistration/:id --------> DELETE -----> Cancel registration
+        /Profile -----> GET ----> View user profile
+        /Admin/Events -----> GET -----> View all events
+        /Admin/AddEvent -----> POST ------> Add a new event
+        /Admin/Events/:id ------> PUT ------> Update event details
+        /Admin/DeleteEvent/:id ------> DELETE ------> Delete an event
+        /Admin/Users ------> GET ------> View all users
+        /Admin/Registrations -------> GET ------> View all registrations
+
+4.  Deciding security   
+
+        1. For Register and login Routes, we will use JWT Authentication.
+        2. For all other routes, we will use the JWT Token to validate the user.
+
+5.  Deciding Database collection
+
+        1.User collection ----> to store the user data
+        2.Events collection ----> to store all the event deatils in the database
+        3.Registrations collection ----> To store the events registered by the user

@@ -7,7 +7,6 @@
 
         /Events                  ----> Display all available events
         /Events/:id              ----> View a specific event
-        /Events/search           ----> Search events
         /MyRegistrations         ----> View my registered events
         /RegisterEvent/:eventId  ----> Register for an event
         /CancelRegistration/:id  ----> Cancel an event registration
